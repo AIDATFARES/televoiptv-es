@@ -1,0 +1,63 @@
+/* Televo IPTV design tokens: deep burgundy page, solid gold primary (Spanish flag), flag red accent, 6-12px corners, no gradients or glows */
+:root {
+  --bg: #1d0a10;
+  --bg-2: #260e16;
+  --bg-3: #301420;
+  --panel: #2c1019;
+  --panel-2: #26101a;
+  --field: #26101a;
+  --surface: #2c1019;
+  --surface-2: #3a1a28;
+  --card: #2c1019;
+  --border: rgba(246, 236, 220, 0.16);
+  --border-strong: rgba(246, 236, 220, 0.3);
+
+  --text: #f6ecdc;
+  --text-2: #e3d6c6;
+  --muted: #c3ada2;
+  --link: #f7da7a;
+
+  --c1: #f4c430;
+  --c1-deep: #e0b01c;
+  --c1-ink: #1d0a10;
+  --c2: #ef5a66;
+  --c2-ink: #c60b1e;
+  --c3: #f7da7a;
+  --c3-soft: rgba(244, 196, 48, 0.14);
+  --ink: #1d0a10;
+  --night: #130509;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --wa-ink: #8ff0b6;
+  --danger: #ff8d93;
+  --warn: #f4c430;
+
+  --grad: #f4c430;
+  --grad-warm: #c60b1e;
+  --grad-text: #f4c430;
+  --grad-aurora: #260e16;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --glow: none;
+  --lift: 0 2px 6px rgba(0, 0, 0, 0.35);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 3px;
+  --r-sm: 6px;
+  --r: 8px;
+  --r-lg: 12px;
+  --r-pill: 999px;
+
+  --container: 1180px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: ease;
+  --ease-out: ease;
+  --dur: 0.3s;
+  --dur-fast: 0.15s;
+
+  color-scheme: dark;
+}

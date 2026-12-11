@@ -1,0 +1,118 @@
+/**
+ * Dispositivos compatibles.
+ * Televo IPTV se reproduce dentro de aplicaciones: un dispositivo es compatible cuando
+ * existe un reproductor adecuado. `supported: false` lo oculta en toda la web.
+ */
+export const devices = [
+  {
+    slug: 'firestick',
+    name: 'Amazon Fire TV y Firestick',
+    short: 'Firestick',
+    seoName: 'Firestick y Fire TV',
+    group: 'tv',
+    icon: 'stick',
+    store: 'Amazon Appstore',
+    summary: 'Conecta el stick a un puerto HDMI, descarga un reproductor de la Amazon Appstore e introduce tu [acceso Xtream o M3U](/support/getting-started/#login-types). Una forma barata de darle apps modernas a una tele más antigua.',
+    supported: true,
+  },
+  {
+    slug: 'android-tv',
+    name: 'Android TV y Google TV',
+    short: 'Android TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'Google Play Store',
+    summary: 'Los televisores Sony, TCL, Hisense y Philips, además de Chromecast con Google TV y NVIDIA Shield, descargan reproductores de Google Play, la misma tienda de un [móvil Android](/installation/android/).',
+    supported: true,
+  },
+  {
+    slug: 'samsung-tv',
+    name: 'Smart TV Samsung',
+    short: 'Samsung TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'Samsung Apps (Smart Hub)',
+    summary: 'Los modelos Tizen recientes no necesitan caja extra: elige un reproductor en Samsung Apps e inicia sesión. Las [teles LG](/installation/lg-tv/) funcionan casi igual.',
+    supported: true,
+  },
+  {
+    slug: 'lg-tv',
+    name: 'Smart TV LG',
+    short: 'LG TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'LG Content Store',
+    summary: 'Un televisor webOS instala su reproductor desde la LG Content Store y reproduce Televo IPTV por sí solo, como una [tele Samsung](/installation/samsung-tv/).',
+    supported: true,
+  },
+  {
+    slug: 'apple-tv',
+    name: 'Apple TV',
+    short: 'Apple TV',
+    group: 'tv',
+    icon: 'box',
+    store: 'App Store',
+    summary: 'Un reproductor para tvOS y el mando Siri Remote dejan el salón muy ordenado, y varias de esas apps también funcionan en [iPhone y iPad](/installation/iphone/).',
+    supported: true,
+  },
+  {
+    slug: 'mag',
+    name: 'Cajas MAG',
+    short: 'Caja MAG',
+    seoName: 'caja MAG',
+    group: 'tv',
+    icon: 'box',
+    store: null,
+    summary: 'No hace falta ninguna app. Envíanos la dirección MAC que lleva la caja debajo y escribe la dirección del portal en sus ajustes. La respuesta sobre los [tipos de acceso](/support/getting-started/#login-types) explica los portales.',
+    supported: true,
+  },
+  {
+    slug: 'iphone',
+    name: 'iPhone y iPad',
+    short: 'iPhone y iPad',
+    group: 'mobile',
+    icon: 'phone',
+    store: 'App Store',
+    summary: 'Lleva la tele contigo en iOS e iPadOS y, al llegar a casa, envíala a una pantalla grande con [Apple TV](/installation/apple-tv/) o AirPlay.',
+    supported: true,
+  },
+  {
+    slug: 'android',
+    name: 'Móviles y tabletas Android',
+    short: 'Android móvil',
+    seoName: 'móvil y tableta Android',
+    group: 'mobile',
+    icon: 'tablet',
+    store: 'Google Play Store',
+    summary: 'Los Galaxy, Pixel, Xiaomi y otros Android usan los mismos reproductores que [Android TV](/installation/android-tv/), así que un solo acceso puede servir para los dos.',
+    supported: true,
+  },
+  {
+    slug: 'windows',
+    name: 'PC con Windows',
+    short: 'Windows',
+    group: 'computer',
+    icon: 'laptop',
+    store: 'Microsoft Store',
+    summary: 'Mira en tu escritorio con un reproductor de la Microsoft Store, o carga tu [lista M3U](/support/getting-started/#login-types) en un reproductor como VLC.',
+    supported: true,
+  },
+  {
+    slug: 'mac',
+    name: 'Mac',
+    short: 'Mac',
+    group: 'computer',
+    icon: 'laptop',
+    store: 'Mac App Store',
+    summary: 'En un MacBook o iMac, elige un reproductor nativo de la Mac App Store o instala VLC, igual que harías en [Windows](/installation/windows/).',
+    supported: true,
+  },
+];
+
+export const deviceGroups = [
+  { id: 'tv', label: 'Televisores, sticks y cajas' },
+  { id: 'mobile', label: 'Móviles y tabletas' },
+  { id: 'computer', label: 'Ordenadores' },
+];
+
+export const supportedDevices = () => devices.filter((d) => d.supported);
